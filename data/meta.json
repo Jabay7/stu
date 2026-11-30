@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T16:14:06+00:00",
-  "total": 751,
-  "employers_ok": 266,
+  "generated_at": "2026-11-30T20:12:41+00:00",
+  "total": 808,
+  "employers_ok": 265,
   "employers_failed": [
     "greenhouse/amplitude: HTTPError: HTTP Error 404: Not Found",
     "greenhouse/instabase: HTTPError: HTTP Error 404: Not Found",
@@ -11,166 +11,167 @@
     "greenhouse/philo: HTTPError: HTTP Error 404: Not Found",
     "greenhouse/postman: HTTPError: HTTP Error 404: Not Found",
     "ashby/cedar: HTTPError: HTTP Error 404: Not Found",
-    "ashby/foursquare: HTTPError: HTTP Error 404: Not Found"
+    "ashby/foursquare: HTTPError: HTTP Error 404: Not Found",
+    "lever/latch: HTTPError: HTTP Error 404: Not Found"
   ],
   "majors": [
     {
       "id": "cs",
       "label": "Computer Science",
       "group": "STEM",
-      "count": 309
+      "count": 303
     },
     {
       "id": "data",
       "label": "Data Science & Analytics",
       "group": "STEM",
-      "count": 93
+      "count": 98
     },
     {
       "id": "nursing",
       "label": "Nursing",
       "group": "Health",
-      "count": 16
+      "count": 26
     },
     {
       "id": "medicine",
       "label": "Medicine & Pre-Med",
       "group": "Health",
-      "count": 30
+      "count": 47
     },
     {
       "id": "publichealth",
       "label": "Public Health",
       "group": "Health",
-      "count": 0
+      "count": 3
     },
     {
       "id": "biology",
       "label": "Biology & Life Sciences",
       "group": "STEM",
-      "count": 29
+      "count": 30
     },
     {
       "id": "engineering",
       "label": "Engineering (non-software)",
       "group": "STEM",
-      "count": 59
+      "count": 60
     },
     {
       "id": "business",
       "label": "Business & Management",
       "group": "Business",
-      "count": 198
+      "count": 211
     },
     {
       "id": "finance",
       "label": "Finance & Accounting",
       "group": "Business",
-      "count": 56
+      "count": 57
     },
     {
       "id": "marketing",
       "label": "Marketing & Communications",
       "group": "Business",
-      "count": 35
+      "count": 37
     },
     {
       "id": "sales",
       "label": "Sales & Customer Success",
       "group": "Business",
-      "count": 88
+      "count": 87
     },
     {
       "id": "education",
       "label": "Education & Teaching",
       "group": "Social",
-      "count": 14
+      "count": 21
     },
     {
       "id": "law",
       "label": "Law & Criminal Justice",
       "group": "Social",
-      "count": 22
+      "count": 38
     },
     {
       "id": "psych",
       "label": "Psychology & Social Work",
       "group": "Social",
-      "count": 7
+      "count": 14
     },
     {
       "id": "design",
       "label": "Design & Arts",
       "group": "Creative",
-      "count": 44
+      "count": 45
     },
     {
       "id": "hr",
       "label": "Human Resources",
       "group": "Business",
-      "count": 38
+      "count": 37
     },
     {
       "id": "environment",
       "label": "Environmental Science",
       "group": "STEM",
-      "count": 6
+      "count": 8
     }
   ],
   "by_role": {
-    "internship": 355,
-    "new_grad": 58,
-    "entry": 338
+    "internship": 363,
+    "new_grad": 69,
+    "entry": 376
   },
   "by_audience": {
-    "students": 361,
-    "grads": 52,
-    "open": 338
+    "students": 369,
+    "grads": 63,
+    "open": 376
   },
   "by_state": {
-    "CA": 185,
-    "NY": 100,
-    "NC": 44,
-    "IL": 26,
-    "PA": 16,
+    "CA": 179,
+    "NY": 103,
+    "NC": 69,
+    "IL": 28,
+    "AR": 25,
+    "PA": 17,
     "TX": 15,
     "MA": 13,
-    "AR": 11,
+    "GA": 12,
     "FL": 9,
+    "VA": 8,
+    "AZ": 8,
     "TN": 8,
-    "GA": 8,
     "WA": 7,
-    "AZ": 7,
-    "NJ": 7,
     "OR": 7,
-    "NV": 6,
+    "NJ": 7,
     "OH": 6,
-    "VA": 5,
-    "IN": 4,
+    "NV": 6,
+    "WI": 5,
     "CO": 4,
+    "IN": 4,
     "MI": 4,
-    "KY": 4,
+    "UT": 4,
+    "KY": 3,
     "AL": 3,
     "ME": 3,
-    "MD": 2,
-    "UT": 2,
-    "KS": 2,
-    "WI": 2,
     "NH": 2,
+    "MD": 2,
+    "IA": 2,
+    "DE": 1,
     "LA": 1,
-    "SC": 1,
+    "RI": 1,
     "NM": 1,
     "CT": 1,
+    "KS": 1,
     "MN": 1,
-    "RI": 1,
-    "DE": 1,
-    "IA": 1
+    "SC": 1
   },
   "by_source": {
-    "greenhouse": 401,
-    "ashby": 87,
-    "lever": 122,
+    "greenhouse": 393,
+    "ashby": 85,
+    "lever": 123,
     "smartrecruiters": 60,
-    "workday": 81
+    "workday": 147
   }
 }
