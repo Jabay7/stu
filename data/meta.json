@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:55:38+00:00",
-  "total": 759,
+  "generated_at": "2026-12-05T16:20:42+00:00",
+  "total": 845,
   "employers_ok": 263,
   "employers_failed": [
     "greenhouse/amplitude: HTTPError: HTTP Error 404: Not Found",
@@ -21,85 +21,85 @@
       "id": "cs",
       "label": "Computer Science",
       "group": "STEM",
-      "count": 289
+      "count": 295
     },
     {
       "id": "data",
       "label": "Data Science & Analytics",
       "group": "STEM",
-      "count": 91
+      "count": 102
     },
     {
       "id": "nursing",
       "label": "Nursing",
       "group": "Health",
-      "count": 19
+      "count": 48
     },
     {
       "id": "medicine",
       "label": "Medicine & Pre-Med",
       "group": "Health",
-      "count": 40
+      "count": 47
     },
     {
       "id": "publichealth",
       "label": "Public Health",
       "group": "Health",
-      "count": 3
+      "count": 6
     },
     {
       "id": "biology",
       "label": "Biology & Life Sciences",
       "group": "STEM",
-      "count": 29
+      "count": 34
     },
     {
       "id": "engineering",
       "label": "Engineering (non-software)",
       "group": "STEM",
-      "count": 56
+      "count": 67
     },
     {
       "id": "business",
       "label": "Business & Management",
       "group": "Business",
-      "count": 199
+      "count": 217
     },
     {
       "id": "finance",
       "label": "Finance & Accounting",
       "group": "Business",
-      "count": 61
+      "count": 67
     },
     {
       "id": "marketing",
       "label": "Marketing & Communications",
       "group": "Business",
-      "count": 41
+      "count": 42
     },
     {
       "id": "sales",
       "label": "Sales & Customer Success",
       "group": "Business",
-      "count": 89
+      "count": 90
     },
     {
       "id": "education",
       "label": "Education & Teaching",
       "group": "Social",
-      "count": 16
+      "count": 14
     },
     {
       "id": "law",
       "label": "Law & Criminal Justice",
       "group": "Social",
-      "count": 34
+      "count": 50
     },
     {
       "id": "psych",
       "label": "Psychology & Social Work",
       "group": "Social",
-      "count": 9
+      "count": 15
     },
     {
       "id": "design",
@@ -111,67 +111,67 @@
       "id": "hr",
       "label": "Human Resources",
       "group": "Business",
-      "count": 34
+      "count": 33
     },
     {
       "id": "environment",
       "label": "Environmental Science",
       "group": "STEM",
-      "count": 4
+      "count": 5
     }
   ],
   "by_role": {
-    "internship": 362,
-    "new_grad": 55,
-    "entry": 342
+    "internship": 373,
+    "new_grad": 84,
+    "entry": 388
   },
   "by_audience": {
-    "students": 369,
-    "grads": 49,
-    "open": 341
+    "students": 388,
+    "grads": 66,
+    "open": 391
   },
   "by_state": {
-    "CA": 172,
-    "NY": 108,
-    "NC": 38,
-    "IL": 28,
+    "CA": 170,
+    "NY": 114,
+    "NC": 67,
+    "IL": 32,
+    "RI": 21,
     "PA": 17,
-    "AR": 17,
-    "TX": 15,
-    "MA": 13,
-    "GA": 13,
-    "OH": 11,
+    "AZ": 15,
+    "TX": 13,
+    "MA": 12,
     "WA": 11,
-    "MI": 10,
-    "TN": 9,
+    "GA": 11,
+    "AR": 10,
     "FL": 9,
-    "AZ": 8,
+    "SC": 9,
+    "TN": 9,
     "CO": 7,
     "NJ": 6,
-    "RI": 6,
-    "SC": 6,
     "NV": 6,
+    "OH": 6,
     "VA": 4,
-    "IN": 4,
-    "KY": 4,
+    "MI": 4,
     "AL": 3,
-    "WI": 3,
     "ME": 3,
-    "NH": 2,
+    "IN": 3,
+    "OR": 2,
+    "UT": 2,
+    "KS": 2,
+    "WI": 2,
     "MD": 2,
+    "NH": 2,
+    "KY": 2,
     "MN": 2,
-    "KS": 1,
-    "CT": 1,
-    "NM": 1,
     "IA": 1,
-    "OR": 1,
-    "LA": 1
+    "LA": 1,
+    "CT": 1
   },
   "by_source": {
-    "greenhouse": 388,
+    "greenhouse": 381,
     "ashby": 86,
-    "lever": 122,
+    "lever": 126,
     "smartrecruiters": 60,
-    "workday": 103
+    "workday": 192
   }
 }
