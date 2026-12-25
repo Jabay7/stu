@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:49:52+00:00",
-  "total": 814,
+  "generated_at": "2026-12-25T14:45:34+00:00",
+  "total": 787,
   "employers_ok": 262,
   "employers_failed": [
     "greenhouse/amplitude: HTTPError: HTTP Error 404: Not Found",
@@ -22,7 +22,7 @@
       "id": "cs",
       "label": "Computer Science",
       "group": "STEM",
-      "count": 269
+      "count": 267
     },
     {
       "id": "data",
@@ -34,43 +34,43 @@
       "id": "nursing",
       "label": "Nursing",
       "group": "Health",
-      "count": 49
+      "count": 34
     },
     {
       "id": "medicine",
       "label": "Medicine & Pre-Med",
       "group": "Health",
-      "count": 48
+      "count": 44
     },
     {
       "id": "publichealth",
       "label": "Public Health",
       "group": "Health",
-      "count": 5
+      "count": 4
     },
     {
       "id": "biology",
       "label": "Biology & Life Sciences",
       "group": "STEM",
-      "count": 24
+      "count": 25
     },
     {
       "id": "engineering",
       "label": "Engineering (non-software)",
       "group": "STEM",
-      "count": 67
+      "count": 65
     },
     {
       "id": "business",
       "label": "Business & Management",
       "group": "Business",
-      "count": 223
+      "count": 217
     },
     {
       "id": "finance",
       "label": "Finance & Accounting",
       "group": "Business",
-      "count": 66
+      "count": 63
     },
     {
       "id": "marketing",
@@ -82,19 +82,19 @@
       "id": "sales",
       "label": "Sales & Customer Success",
       "group": "Business",
-      "count": 97
+      "count": 94
     },
     {
       "id": "education",
       "label": "Education & Teaching",
       "group": "Social",
-      "count": 12
+      "count": 11
     },
     {
       "id": "law",
       "label": "Law & Criminal Justice",
       "group": "Social",
-      "count": 41
+      "count": 39
     },
     {
       "id": "psych",
@@ -118,62 +118,61 @@
       "id": "environment",
       "label": "Environmental Science",
       "group": "STEM",
-      "count": 10
+      "count": 11
     }
   ],
   "by_role": {
-    "internship": 346,
-    "new_grad": 87,
-    "entry": 381
+    "internship": 343,
+    "new_grad": 76,
+    "entry": 368
   },
   "by_audience": {
-    "students": 360,
-    "grads": 73,
-    "open": 381
+    "students": 353,
+    "grads": 66,
+    "open": 368
   },
   "by_state": {
     "CA": 179,
-    "NY": 93,
+    "NY": 92,
     "NC": 65,
-    "IL": 21,
     "RI": 21,
     "PA": 20,
     "AZ": 18,
     "TX": 15,
+    "IL": 14,
     "MA": 13,
-    "KY": 10,
-    "TN": 10,
+    "FL": 9,
     "WA": 9,
     "SC": 9,
     "GA": 8,
-    "FL": 8,
     "WV": 8,
-    "OH": 7,
+    "TN": 7,
     "IN": 7,
     "CO": 6,
+    "OH": 6,
     "NJ": 5,
+    "KY": 4,
     "MI": 4,
-    "AL": 4,
     "UT": 3,
-    "NV": 3,
-    "WI": 3,
     "VA": 3,
-    "OR": 3,
+    "AL": 3,
+    "NV": 3,
     "NH": 2,
+    "OR": 2,
+    "ME": 2,
     "MD": 2,
     "CT": 2,
-    "ME": 2,
     "MN": 2,
-    "IA": 1,
-    "LA": 1,
     "KS": 1,
+    "WI": 1,
+    "LA": 1,
     "MT": 1
   },
   "by_source": {
     "greenhouse": 374,
     "ashby": 93,
-    "lever": 112,
+    "lever": 111,
     "smartrecruiters": 60,
-    "workday": 175
+    "workday": 149
   }
 }
