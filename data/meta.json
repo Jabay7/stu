@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:45:34+00:00",
-  "total": 787,
+  "generated_at": "2026-12-26T14:09:13+00:00",
+  "total": 791,
   "employers_ok": 262,
   "employers_failed": [
     "greenhouse/amplitude: HTTPError: HTTP Error 404: Not Found",
@@ -28,7 +28,7 @@
       "id": "data",
       "label": "Data Science & Analytics",
       "group": "STEM",
-      "count": 97
+      "count": 98
     },
     {
       "id": "nursing",
@@ -40,7 +40,7 @@
       "id": "medicine",
       "label": "Medicine & Pre-Med",
       "group": "Health",
-      "count": 44
+      "count": 47
     },
     {
       "id": "publichealth",
@@ -52,7 +52,7 @@
       "id": "biology",
       "label": "Biology & Life Sciences",
       "group": "STEM",
-      "count": 25
+      "count": 22
     },
     {
       "id": "engineering",
@@ -76,13 +76,13 @@
       "id": "marketing",
       "label": "Marketing & Communications",
       "group": "Business",
-      "count": 38
+      "count": 39
     },
     {
       "id": "sales",
       "label": "Sales & Customer Success",
       "group": "Business",
-      "count": 94
+      "count": 97
     },
     {
       "id": "education",
@@ -100,7 +100,7 @@
       "id": "psych",
       "label": "Psychology & Social Work",
       "group": "Social",
-      "count": 5
+      "count": 4
     },
     {
       "id": "design",
@@ -118,18 +118,18 @@
       "id": "environment",
       "label": "Environmental Science",
       "group": "STEM",
-      "count": 11
+      "count": 9
     }
   ],
   "by_role": {
-    "internship": 343,
-    "new_grad": 76,
-    "entry": 368
+    "internship": 350,
+    "new_grad": 77,
+    "entry": 364
   },
   "by_audience": {
-    "students": 353,
-    "grads": 66,
-    "open": 368
+    "students": 360,
+    "grads": 67,
+    "open": 364
   },
   "by_state": {
     "CA": 179,
@@ -137,42 +137,43 @@
     "NC": 65,
     "RI": 21,
     "PA": 20,
-    "AZ": 18,
+    "AZ": 19,
     "TX": 15,
     "IL": 14,
     "MA": 13,
-    "FL": 9,
     "WA": 9,
-    "SC": 9,
-    "GA": 8,
+    "FL": 9,
+    "SC": 8,
     "WV": 8,
+    "GA": 8,
+    "MN": 8,
+    "OH": 7,
     "TN": 7,
-    "IN": 7,
     "CO": 6,
-    "OH": 6,
     "NJ": 5,
-    "KY": 4,
     "MI": 4,
-    "UT": 3,
+    "IN": 4,
     "VA": 3,
-    "AL": 3,
     "NV": 3,
+    "UT": 3,
+    "AL": 3,
     "NH": 2,
-    "OR": 2,
-    "ME": 2,
     "MD": 2,
     "CT": 2,
-    "MN": 2,
+    "OR": 2,
+    "KY": 2,
+    "ME": 2,
     "KS": 1,
     "WI": 1,
+    "MT": 1,
     "LA": 1,
-    "MT": 1
+    "MO": 1
   },
   "by_source": {
     "greenhouse": 374,
     "ashby": 93,
     "lever": 111,
     "smartrecruiters": 60,
-    "workday": 149
+    "workday": 153
   }
 }
